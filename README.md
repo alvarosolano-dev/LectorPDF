@@ -1,4 +1,4 @@
-# 📖 Lector PDF
+# Lector PDF
 
 **Lector PDF** es una app gratuita para Android que convierte la lectura de PDFs en algo cómodo: modo lectura tipo libro, resaltador, lectura en voz alta y OCR para documentos escaneados. Todo funciona **sin internet** y sin cuentas ni publicidad.
 
@@ -10,7 +10,7 @@
 
 ---
 
-## ✨ ¿Para qué sirve?
+## ¿Para qué sirve?
 
 Pensada para **estudiar y leer documentos largos desde el celular o la tablet**: apuntes, apuntes de facultad, normativa, libros en PDF, etc. Con Lector PDF podés:
 
@@ -21,7 +21,7 @@ Pensada para **estudiar y leer documentos largos desde el celular o la tablet**:
 
 ---
 
-## 🧰 Qué incluye
+## Qué incluye
 
 | Función | Detalle |
 |---|---|
@@ -47,7 +47,7 @@ Pensada para **estudiar y leer documentos largos desde el celular o la tablet**:
 
 ---
 
-## 🚀 Cómo se usa
+## Cómo se usa
 
 1. Abrí la app y tocá **Abrir PDF** (o el ícono de carpeta arriba a la derecha) y elegí un archivo.
 2. Vas a ver dos pestañas:
@@ -75,7 +75,7 @@ Pensada para **estudiar y leer documentos largos desde el celular o la tablet**:
 
 ---
 
-## 🔒 Seguridad y privacidad
+## Seguridad y privacidad
 
 Te explico con transparencia qué hace y qué no hace la app, para que no tengas que confiar a ciegas:
 
@@ -107,7 +107,7 @@ Te explico con transparencia qué hace y qué no hace la app, para que no tengas
 
 ---
 
-## ☕ Apoyá el proyecto
+## Apoyá el proyecto
 
 La app es gratis. Si te resultó útil, dentro de la app hay un botón **“Invitame una Donsatur”** (ícono ⓘ arriba a la derecha) con los datos para colaborar de forma voluntaria.
 
